@@ -27,7 +27,7 @@ Add your course schedule using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-'''<html>
+```<html>
     <head>
         <title>SCHEDULE</title>
     </head>
@@ -133,7 +133,7 @@ Execute the program using runserver command.
 
     </body>
 </html>
-'''
+```
 
 ## OUTPUT
 ![alt text](<Screenshot 2026-11-26 104135.png>)
